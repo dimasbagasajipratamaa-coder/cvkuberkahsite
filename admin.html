@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin - CV Kuberkah</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="frontend/css/style.css">
+    
+    <!-- Vue 3 & Vue Router CDN -->
+    <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+    <script src="https://unpkg.com/vue-router@4.0.15/dist/vue-router.global.prod.js"></script>
+</head>
+<body class="admin-portal-body">
+    <div id="app">
+        <!-- Render Admin Views -->
+        <router-view></router-view>
+    </div>
+
+    <!-- API Client Integration -->
+    <script src="frontend/js/api.js"></script>
+    
+    <!-- Admin Component Views -->
+    <script src="frontend/views/AdminLogin.js"></script>
+    <script src="frontend/views/AdminDashboard.js"></script>
+    
+    <!-- Admin App Setup -->
+    <script src="frontend/js/admin-app.js"></script>
+</body>
+</html>

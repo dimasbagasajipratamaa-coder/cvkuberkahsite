@@ -1,0 +1,11 @@
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+
+# Uploads (ignore all except .gitkeep)
+/uploads/*
+!/uploads/.gitkeep

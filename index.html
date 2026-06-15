@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Kuberkah - Pembuat CV ATS & Surat Lamaran Kerja Professional</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="frontend/css/style.css">
+    
+    <!-- Vue 3 & Vue Router CDN -->
+    <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+    <script src="https://unpkg.com/vue-router@4.0.15/dist/vue-router.global.prod.js"></script>
+</head>
+<body>
+    <div id="app">
+        <!-- Main Route Views Rendered Here -->
+        <router-view></router-view>
+    </div>
+
+    <!-- API Client Integration -->
+    <script src="frontend/js/api.js"></script>
+    
+    <!-- Component Views -->
+    <script src="frontend/views/Landing.js"></script>
+    <script src="frontend/views/Auth.js"></script>
+    <script src="frontend/views/CvCreator.js"></script>
+    
+    <!-- App Setup & Mounting -->
+    <script src="frontend/js/app.js"></script>
+</body>
+</html>
